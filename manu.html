@@ -1,0 +1,480 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="stylesheet" href="manu.css">
+  <title>manualidades</title>
+</head>
+
+<body>
+
+<!-- NAV -->
+<nav class="navbar">
+  <a href="index.html">
+    <img class="logo" src="logop.png" alt="logo">
+  </a>
+
+  <ul class="nav-links">
+    <li><a href="rop.html">Dama</a></li>
+     <li><a href="huipiles.html">Huipiles</a></li>
+      <li><a href="guayaberas.html">Guayaberas</a></li>
+    <li><a href="manu.html">Manualidades</a></li>
+    <li><a href="ves.html">Vestidos XV</a></li>
+    <li><a href="ale.html">Alebrijes</a></li>
+
+    <li class="cart-icon" onclick="toggleCart()">
+      🛒 <span id="cart-count">0</span>
+    </li>
+  </ul>
+</nav>
+
+<div class="top-bar">
+    <div class="carousel-text">
+      <p>✨ Transforma ideas en arte</p>
+      <p>🌸 La magia está en tus manos.</p>
+      <p>🎁 La creatividad no tiene fronteras.</p>
+      <p>💜 Cada manualidad, una nueva aventura.</p>
+    </div>
+  </div>
+
+<!-- CARRITO -->
+<div class="cart-panel" id="cart-panel">
+  <span class="cerrar-cart" onclick="toggleCart()">✖</span>
+  <h3>Tu carrito 🛍️</h3>
+  <div class="cart-items"></div>
+  <div class="cart-total">Total: $0 MXN</div>
+  <a href="formulario.html" style="background-color:  #ffd700; color: rgb(7, 6, 6); padding: 15px 25px; text-decoration: none; border-radius: 5px; font-weight: bold; text-align: center;">
+    Proceder al Envío
+</a>
+</div>
+
+<!-- PRODUCTOS -->
+<section class="productos">
+  <h2 class="section-title">Pequeñas piezas, grandes tradiciones.</h2>
+
+  <div class="grid-productos">
+
+    <!-- EJEMPLO DE PRODUCTO CORREGIDO -->
+       <div class="producto-card" >
+      <img src="manualidades/m1.webp" alt="Centro de mesa">
+      <h3>Flor de Tradición</h3>
+      <p class="precio">$150 MXN</p>
+      <p class="descripcion">Centro de mesa artesanal con detalles florales y madera tallada, ideal para dar vida y color a cualquier espacio.</p>
+      <button class="btn" data-id="Flor de Tradición"
+      onclick="addToCart('Flor de Tradición', 150,'Flor de Tradición')">Agregar al carrito</button>
+    </div>
+
+      <!-- Producto 2 -->
+      <div class="producto-card">
+        <img src="manualidades/te" alt="Vestido para niña">
+        <h3>Sol de Palma</h3>
+        <p class="precio">$180 MXN</p>
+        <p class="descripcion">Pieza tejida a mano con fibras naturales, ligera y fresca, perfecta para ocasiones especiales o uso decorativo.</p>
+        <button class="btn" data-id="Sol de Palma"
+      onclick="addToCart('Sol de Palma',180,'Sol de Palma')">Agregar al carrito</button>
+      </div>
+
+      <!-- Producto 3 -->
+      <div class="producto-card">
+        <img src="manualidades/m1.jpg" alt="Blusa tradicional">
+        <h3> Servilletas de Rosas</h3>
+        <p class="precio">$200 MXN</p>
+        <p class="descripcion">Servilleta bordada a mano con motivos florales tradicionales, un toque elegante y cultural para tu mesa.</p>
+          <button class="btn" data-id="Servilletas de Rosas"
+          onclick="addToCart('Servilletas de Rosas', 200,'Servilletas de Rosas')">Agregar al carrito</button>
+      </div>
+
+      <!-- Producto 4 -->
+      <div class="producto-card">
+        <img src="manualidades/m2.jpg" alt="Alebrije">
+        <h3>Camino mixteco</h3>
+        <p class="precio">$450 MXN</p>
+        <p class="descripcion">Bolsa artesanal con patrones geométricos y colores vibrantes, resistente y perfecta para el día a día</p>
+           <button class="btn" data-id="Camino mixteco"
+           onclick="addToCart('Camino mixteco', 450,'Camino mixteco')">Agregar al carrito</button>
+      </div>
+
+      <!-- Producto 5 -->
+      <div class="producto-card">
+        <img src="manualidades/m3.jpg" alt="Blusa tradicional">
+        <h3>Jardín Bordado</h3>
+        <p class="precio">$380 MXN</p>
+        <p class="descripcion">Bolsa hecha a mano con bordados florales llenos de color, ideal para destacar tu estilo con arte tradicional.</p>
+         <button class="btn" data-id="Jardín Bordado"
+         onclick="addToCart('Jardín Bordado', 380,'Jardín Bordado')">Agregar al carrito</button>
+
+      </div>
+<!-- Producto 6 -->
+     <div class="producto-card">
+        <img src="manualidades/m4.jpg" alt="Blusa tradicional">
+        <h3>Brisa de Palma</h3>
+        <p class="precio">$500 MXN</p>
+        <p class="descripcion">Bolsa tejida en palma natural con diseño minimalista, fresca, ligera y funcional para cualquier ocasión.</p>
+        <button class="btn" data-id="Brisa de Palma"
+        onclick="addToCart('Brisa de Palma', 500,'Brisa de Palma')">Agregar al carrito</button>
+      </div>
+      <!-- Producto 7 -->
+      <div class="producto-card">
+        <img src="manualidades/m5.jpg" alt="Blusa tradicional">
+        <h3>Aretes Bordado de Luna</h3>
+        <p class="precio">$80 MXN</p>
+        <p class="descripcion">Aretes tejidos a mano con diseño geométrico tradicional y borlas de hilo que aportan movimiento y elegancia artesanal.</p>
+          <button class="btn"data-id="Aretes Bordado de Luna"
+           onclick="addToCart('Aretes Bordado de Luna', 80,'Aretes Bordado de Luna')">Agregar al carrito</button>
+      </div>
+      <!-- Producto 8 -->
+      <div class="producto-card">
+        <img src="manualidades/m6.jpg" alt="Blusa tradicional">
+        <h3>Collar Corazón Florido</h3>
+        <p class="precio">$100 MXN</p>
+        <p class="descripcion">Collar artesanal con dije bordado en forma de corazón, inspirado en flores tradicionales y montado en cordón tejido.</p>
+       
+          <button class="btn" data-id="Collar Corazón Florido"
+          onclick="addToCart('Collar Corazón Florido', 100,'Collar Corazón Florido')">Agregar al carrito</button>
+
+      </div>
+      <!-- Producto 9 -->
+      <div class="producto-card">
+        <img src="manualidades/m7.jpg" alt="Blusa tradicional">
+        <h3>Bolso Camino de Colores</h3>
+        <p class="precio">$250 MXN</p>
+        <p class="descripcion">Bolso tejido a mano con patrones geométricos vibrantes, ideal para uso diario y para llevar lo esencial con estilo artesanal.</p>
+        
+          <button class="btn"data-id="Bolso Camino de Colores"
+           onclick="addToCart('Bolso Camino de Colores', 250,'Bolso Camino de Colores')">Agregar al carrito</button>
+
+      </div>
+      <!-- Producto 10 -->
+      <div class="producto-card">
+        <img src="manualidades/m8.jpg" alt="Blusa tradicional">
+        <h3>Servilleta Jardín Ancestral</h3>
+        <p class="precio">$180 MXN</p>
+        <p class="descripcion">Servilleta bordada a mano con motivos florales tradicionales, perfecta para mesas que celebran la herencia artesanal.</p>
+
+         <button class="btn" data-id="Servilleta Jardín Ancestral"
+         onclick="addToCart('Servilleta Jardín Ancestral', 180,'Servilleta Jardín Ancestral')">Agregar al carrito</button>
+
+      </div>
+      <!-- Producto 11 -->
+      <div class="producto-card">
+        <img src="manualidades/m9.jpg" alt="Blusa tradicional">
+        <h3>Servilletero Flor del Maíz</h3>
+        <p class="precio">$150 MXN</p>
+        <p class="descripcion">Servilletero artesanal con bordado floral central y delicado borde tejido que realza cualquier mesa.</p>
+        
+          <button class="btn" data-id="Servilletero Flor del Maíz"
+          onclick="addToCart('Servilletero Flor del Maíz', 150,'Servilletero Flor del Maíz')">Agregar al carrito</button>
+        
+      </div>
+<!-- Producto 12 -->
+      <div class="producto-card">
+        <img src="manualidades/m10.jpg" alt="Blusa tradicional">
+        <h3>Tenate frutero Raíz Viva</h3>
+        <p class="precio">$320 MXN</p>
+        <p class="descripcion">Tenate tejido a mano con diseño geométrico tradicional, ideal para frutas, pan o como pieza decorativa.</p>
+    
+        <button class="btn" data-id="Tenate frutero Raíz Viva"
+        onclick="addToCart('Tenate frutero Raíz Viva', 320,'Tenate frutero Raíz Viva')">Agregar al carrito</button>
+     
+      </div>
+<!-- Producto 13 -->
+      <div class="producto-card">
+        <img src="manualidades/m11.jpg" alt="Blusa tradicional">
+        <h3>Servilleta Canasta de Tradición</h3>
+        <p class="precio">$180 MXN</p>
+        <p class="descripcion">Servilleta bordada a mano con motivos florales y diseño tradicional, ideal para mesas artesanales.</p>
+        
+        <button class="btn"data-id="Servilleta Canasta de Tradición"
+         onclick="addToCart('Servilleta Canasta de Tradición', 180,'Servilleta Canasta de Tradición')">Agregar al carrito</button>
+
+      
+      </div>
+      <!-- Producto 14 -->
+      <div class="producto-card">
+        <img src="manualidades/m12.jpg" alt="Blusa tradicional">
+        <h3>Bolso Jardín Nocturno</h3>
+        <p class="precio">$380 MXN</p>
+        <p class="descripcion">Bolso textil bordado con flores vibrantes sobre fondo oscuro; resistente y perfecto para uso diario.</p>
+       
+         <button class="btn" data-id="Bolso Jardín Nocturno"
+         onclick="addToCart('Bolso Jardín Nocturno', 380,'Bolso Jardín Nocturno')">Agregar al carrito</button>
+
+
+      </div>
+      <!-- Producto 15 -->
+      <div class="producto-card">
+        <img src="manualidades/m13.jpg" alt="Blusa tradicional">
+        <h3>Servilleta Flor de Encaje</h3>
+        <p class="precio">$150 MXN</p>
+        <p class="descripcion">Servilleta blanca con bordado floral colorido y delicado borde de encaje artesanal.</p>
+        
+           <button class="btn" data-id="Servilleta Flor de Encaje"
+           onclick="addToCart('Servilleta Flor de Encaje', 150,'Servilleta Flor de Encaje')">Agregar al carrito</button>
+
+
+      </div>
+      <!-- Producto 16 -->
+      <div class="producto-card">
+        <img src="manualidades/m14.jpg" alt="Blusa tradicional">
+        <h3>Aretes Raíz Ancestral</h3>
+        <p class="precio">$120 MXN</p>
+        <p class="descripcion">Aretes tejidos a mano con patrón geométrico y borlas suaves que aportan movimiento y carácter.</p>
+      
+         <button class="btn"data-id="Aretes Raíz Ancestral"
+          onclick="addToCart('Aretes Raíz Ancestral', 120,'Aretes Raíz Ancestral')">Agregar al carrito</button>
+
+    </div>
+    <!-- Producto 17 -->
+      <div class="producto-card">
+        <img src="manualidades/m16.jpg" alt="Blusa tradicional">
+        <h3>Bolso Sol del Telar</h3>
+        <p class="precio">$210 MXN</p>
+        <p class="descripcion">Bolso tejido con diseños geométricos tradicionales y asas firmes, funcional y auténtico.</p>
+        <form action="agregar_carrito.php" method="POST">
+          <input type="hidden" name="nombre" value="Blusa María">
+          <input type="hidden" name="precio" value="420">
+         <button class="btn" data-id="Bolso Sol del Telar"
+         onclick="addToCart('Bolso Sol del Telar', 210,'Bolso Sol del Telar')">Agregar al carrito</button>
+
+    </div>
+    <!-- Producto 18 -->
+      <div class="producto-card">
+        <img src="manualidades/m15.jpg" alt="Blusa tradicional">
+        <h3>Peineta Primavera Bordada</h3>
+        <p class="precio">$50 MXN</p>
+        <p class="descripcion">Peineta decorativa con bordado floral a mano, ideal para realzar peinados con un toque artesanal.</p>
+        
+         <button class="btn" data-id="Peineta Primavera Bordada"
+          onclick="addToCart('Peineta Primavera Bordada', 50,'Peineta Primavera Bordada')">Agregar al carrito</button>
+
+    </div>
+
+  </div>
+</section>
+
+<div id="modal-seleccion" class="modal-overlay" style="display:none; position:fixed; top:0; left:0; width:100%; height:100%; background:rgba(0,0,0,0.9); z-index:20000; justify-content:center; align-items:center; backdrop-filter: blur(8px);">
+  <div class="modal-content" style="background:#121212; padding:30px; border-radius:25px; width:340px; text-align:center; border: 2px solid #ffd700; animation: goldGlow 2s infinite alternate;">
+    
+    <img id="modal-img" src="" alt="Vista previa" style="width:180px; height:180px; object-fit:cover; border-radius:15px; margin-bottom:15px; border: 2px solid #ffd700; box-shadow: 0 0 15px #ffd700;">
+    
+    <h3 id="modal-titulo" style="margin-bottom:15px; color:#fff; text-shadow: 0 0 10px #ffd700; font-size: 1.4rem;">Producto</h3>
+    
+    <div style="margin-bottom:15px; text-align:left; color: white;">
+      <label style="font-weight:bold; font-size:14px; color: #ffd700;">Selecciona Largo</label>
+      <select id="modal-Largo" class="modal-input-oro">
+        <option value="CH">10 cm</option>
+        <option value="CH">15 cm</option>
+        <option value="M">20 cm</option>
+        <option value="G">25 cm</option>
+        <option value="XG">30 cm</option>
+      </select>
+    </div>
+
+    <div style="margin-bottom:15px; text-align:left; color: white;">
+      <label style="font-weight:bold; font-size:14px; color: #ffd700;">Selecciona Ancho</label>
+      <select id="modal-Ancho" class="modal-input-oro">
+        <option value="CH">5 cm</option>
+        <option value="CH">10 cm</option>
+        <option value="M">15 cm</option>
+        <option value="G">20 cm</option>
+        <option value="XG">25 cm</option>
+        <option value="XG">30 cm</option>
+      </select>
+    </div>
+
+    <div style="margin-bottom:15px; text-align:left; color: white;">
+      <label style="font-weight:bold; font-size:14px; color: #ffd700;">Cantidad:</label>
+      <input type="number" id="modal-cantidad" value="1" min="1" class="modal-input-oro">
+    </div>
+
+    <div style="display:flex; gap:12px;">
+      <button onclick="cerrarModal()" class="btn-modal-oro">Cancelar</button>
+      <button id="btn-confirmar-modal" class="btn-modal-oro">Aceptar</button>
+    </div>
+  </div>
+</div>
+
+<footer class="pie-pagina">
+  <p>&copy; 2026 NiKuelitaNotal. No es una compra, es un legado artesanal.</p>
+</footer>
+<!-- SCRIPT -->
+<script>
+const stockInicial = {
+    "Flor de Tradición": 5, "Sol de Palma": 3, "Servilletas de Rosas": 5,
+    "Camino mixteco": 2, "Jardín Bordado": 4, "Brisa de Palma": 5,
+    "Aretes Bordado de Luna": 3, "Collar Corazón Florido": 5,
+    "Bolso Camino de Colores": 2, "Servilleta Jardín Ancestral": 4,
+    "Servilletero Flor del Maíz": 5, "Tenate frutero Raíz Viva": 3,
+    "Servilleta Canasta de Tradición": 5, "Bolso Jardín Nocturno": 4,
+    "Servilleta Flor de Encaje": 5, "Aretes Raíz Ancestral": 3,
+    "Bolso Sol del Telar": 2, "Peineta Primavera Bordada": 5
+};
+
+let cart = JSON.parse(localStorage.getItem("cart")) || [];
+let inventarioActual = JSON.parse(localStorage.getItem("inventario_manu")) || stockInicial;
+let productoPendiente = null;
+
+function guardarEnStorage() {
+    localStorage.setItem("cart", JSON.stringify(cart));
+    localStorage.setItem("inventario_manu", JSON.stringify(inventarioActual));
+}
+
+/* ====== RENDERIZAR CARRITO (SIN IMAGEN) ====== */
+function renderCart() {
+    const items = document.querySelector(".cart-items");
+    const totalEl = document.querySelector(".cart-total");
+    const countEl = document.getElementById("cart-count");
+    if(!items) return;
+
+    items.innerHTML = "";
+    let total = 0;
+
+    cart.forEach((item, index) => {
+        items.innerHTML += `
+            <div class="cart-item" style="display:flex; justify-content:space-between; align-items:center; margin-bottom:10px; border-bottom:1px solid #444; padding-bottom:10px;">
+                <div style="text-align:left;">
+                    <div style="font-weight:bold; font-size:14px; color: #fff;">${item.nombre}</div>
+                    <div style="font-size:11px; color:#ffd700; margin-top:2px;">
+                        Largo: ${item.largo} | Ancho: ${item.ancho} | Cant: ${item.cantidad}
+                    </div>
+                </div>
+                <div style="text-align:right; min-width:80px;">
+                    <strong style="color: #fff; display:block;">$${item.precioTotal}</strong>
+                    <button onclick="removeItem(${index}, '${item.id}', ${item.cantidad})" 
+                            style="background:none; border:none; color:#ff4757; cursor:pointer; font-size:16px; margin-top:5px;">✖</button>
+                </div>
+            </div>
+        `;
+        total += item.precioTotal;
+    });
+
+    totalEl.textContent = `Total: $${total} MXN`;
+    if(countEl) countEl.textContent = cart.length;
+}
+
+/* ====== LÓGICA DEL MODAL ====== */
+function addToCart(nombre, precio, id) {
+    const stock = inventarioActual[id] || 0;
+    if (stock > 0) {
+        productoPendiente = { nombre, precio, id, stockMax: stock };
+        
+        // Cargar datos en el modal
+        const btn = event.target;
+        const imagen = btn.closest('.producto-card').querySelector('img').src;
+        document.getElementById("modal-img").src = imagen;
+        document.getElementById("modal-titulo").textContent = nombre;
+        document.getElementById("modal-cantidad").max = stock;
+        document.getElementById("modal-cantidad").value = 1;
+        
+        document.getElementById("modal-seleccion").style.display = "flex";
+    } else {
+        alert("Agotado");
+    }
+}
+
+function cerrarModal() {
+    document.getElementById("modal-seleccion").style.display = "none";
+    productoPendiente = null;
+}
+
+function confirmarSeleccion() {
+    if (!productoPendiente) return;
+
+    // Obtener valores de los selectores (IDs exactos del HTML)
+    const largo = document.getElementById("modal-Largo").value; 
+    const ancho = document.getElementById("modal-Ancho").value;
+    const cantidad = parseInt(document.getElementById("modal-cantidad").value);
+
+    if (isNaN(cantidad) || cantidad > productoPendiente.stockMax || cantidad <= 0) {
+        alert("Cantidad no válida");
+        return;
+    }
+
+    // Actualizar inventario
+    inventarioActual[productoPendiente.id] -= cantidad;
+
+    // Agregar al carrito
+    cart.push({
+        nombre: productoPendiente.nombre,
+        precioTotal: productoPendiente.precio * cantidad,
+        id: productoPendiente.id,
+        cantidad: cantidad,
+        largo: largo,
+        ancho: ancho
+    });
+
+    guardarEnStorage();
+    renderCart();
+    actualizarBotonesYStock();
+    cerrarModal();
+    showToast(`${cantidad}x ${productoPendiente.nombre} añadido`);
+}
+
+/* ====== UTILIDADES ====== */
+function removeItem(index, id, cantidad) {
+    if (inventarioActual[id] !== undefined) {
+        inventarioActual[id] += cantidad;
+    }
+    cart.splice(index, 1);
+    guardarEnStorage();
+    renderCart();
+    actualizarBotonesYStock();
+}
+
+function actualizarBotonesYStock() {
+    document.querySelectorAll(".producto-card").forEach(card => {
+        const btn = card.querySelector("button[data-id]");
+        if(!btn) return;
+        const id = btn.dataset.id;
+        const stock = inventarioActual[id] || 0;
+
+        let badge = card.querySelector(".stock-badge");
+        if (!badge) {
+            badge = document.createElement("div");
+            badge.className = "stock-badge";
+            badge.style.cssText = "position:absolute; top:10px; right:10px; background:#af19f5; color:white; padding:4px 10px; border-radius:15px; font-size:11px; font-weight:bold; z-index:5;";
+            card.style.position = "relative";
+            card.appendChild(badge);
+        }
+
+        if (stock > 0) {
+            card.style.filter = "none";
+            badge.textContent = `${stock} disponibles`;
+            btn.textContent = "Agregar al carrito";
+            btn.disabled = false;
+        } else {
+            card.style.filter = "grayscale(1)";
+            badge.textContent = "Agotado";
+            btn.textContent = "No disponible";
+            btn.disabled = true;
+        }
+    });
+}
+
+/* ====== NOTIFICACIONES ====== */
+function showToast(nombre) {
+    let container = document.getElementById('toast-container') || (function() {
+        let c = document.createElement('div'); c.id = 'toast-container';
+        c.style.cssText = "position:fixed; bottom:20px; right:20px; z-index:10000;";
+        document.body.appendChild(c); return c;
+    })();
+    const toast = document.createElement('div');
+    toast.style.cssText = "background:#333; color:white; padding:12px 20px; border-radius:8px; margin-top:10px; border-left:5px solid #af19f5; box-shadow: 0 4px 10px rgba(0,0,0,0.2);";
+    toast.innerHTML = `✨ <b>${nombre}</b>`;
+    container.appendChild(toast);
+    setTimeout(() => { toast.remove(); }, 2500);
+}
+
+function toggleCart() {
+    document.getElementById("cart-panel").classList.toggle("open");
+}
+
+document.addEventListener("DOMContentLoaded", () => {
+    renderCart();
+    actualizarBotonesYStock();
+    document.getElementById("btn-confirmar-modal").onclick = confirmarSeleccion;
+});
+</script>
+</body>
+</html>

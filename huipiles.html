@@ -1,0 +1,534 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="stylesheet" href="huipiles.css">
+  <title>Huipiles</title>
+</head>
+
+<body>
+
+<!-- NAV -->
+<nav class="navbar">
+  <a href="index.html">
+    <img class="logo" src="logop.png" alt="logo">
+  </a>
+
+  <ul class="nav-links">
+    <li><a href="rop.html">Dama</a></li>
+     <li><a href="huipiles.html">Huipiles</a></li>
+      <li><a href="guayaberas.html">Guayaberas</a></li>
+    <li><a href="manu.html">Manualidades</a></li>
+    <li><a href="ves.html">Vestidos XV</a></li>
+    <li><a href="ale.html">Alebrijes</a></li>
+
+    
+
+    <li class="cart-icon" onclick="toggleCart()">
+      🛒 <span id="cart-count">0</span>
+    </li>
+  </ul>
+</nav>
+
+<div class="top-bar">
+    <div class="carousel-text">
+      <p>✨ Vístete de historia, viste un huipil.</p>
+      <p>🌸 Donde el arte y la historia se encuentran.</p>
+      <p>🎁 Cultura y tradición en cada hilo.</p>
+      <p>💜  Lo antiguo, con un toque de estilo.</p>
+    </div>
+  </div>
+<!-- CARRITO -->
+<div class="cart-panel" id="cart-panel">
+  <span class="cerrar-cart" onclick="toggleCart()">✖</span>
+  <h3>Tu carrito 🛍️</h3>
+  <div class="cart-items"></div>
+  <div class="cart-total">Total: $0 MXN</div>
+  <a href="formulario.html" style="background-color: #af19f5; color: white; padding: 15px 25px; text-decoration: none; border-radius: 5px; font-weight: bold; text-align: center;">
+    Proceder al Envío
+  </a>
+</div>
+
+<!-- PRODUCTOS -->
+<section class="productos">
+  <h2 class="section-title">Tejidos que cuentan historias.</h2>
+
+  <div class="grid-productos">
+
+    <!-- EJEMPLO DE PRODUCTO CORREGIDO -->
+    <div class="producto-card" 
+      data-color="rojo" data-estacion="verano" data-ocasion="casual">
+      <img src="Hupil/1.jfif">
+      <h3>Istmeña Flor de Mayo</h3>
+      <p class="precio">$2450 MXN</p>
+      <p class="descripcion">blanca tradicional con bordado floral multicolor.</p>
+
+      <button class="btn" data-id="Istmeña Flor de Mayo"
+      onclick="addToCart('Istmeña Flor de Mayo', 2450,'Istmeña Flor de Mayo')">
+        Agregar al carrito
+      </button>
+    </div>
+
+      <div class="producto-card" 
+      data-color="rojo" data-estacion="verano" data-ocasion="casual">
+      <img src="Hupil/descarga.jfif">
+      <h3>ROJA TIERRA</h3>
+      <p class="precio">$2000 MXN</p>
+      <p class="descripcion">Vestido largo en tono vino con patrones textiles ancestrales.</p>
+
+      <button class="btn" data-id="ROJA TIERRA"
+      onclick="addToCart('ROJA TIERRA', 2000,'ROJA TIERRA')">
+        Agregar al carrito
+      </button>
+    </div>
+
+      <div class="producto-card" 
+      data-color="rojo" data-estacion="verano" data-ocasion="casual">
+      <img src="Hupil/guo1.jfif">
+      <h3>AVIA</h3>
+      <p class="precio">$1500 MXN</p>
+      <p class="descripcion">Huipil bordado con símbolos de aves que representan libertad y conexión espiritual. Diseño auténtico con esencia natural..</p>
+
+      
+      <button class="btn" data-id="AVIA"
+       onclick="addToCart('', 1500,AVIA)">
+        Agregar al carrito
+      </button>
+    </div>
+
+
+      <div class="producto-card" 
+      data-color="rojo" data-estacion="verano" data-ocasion="casual">
+      <img src="Hupil/h1.jpg">
+      <h3>KALÉIDO</h3>
+      <p class="precio">$3500 MXN</p>
+      <p class="descripcion">Vestido artesanal de color crema con geometría vibrante y colores intensos.</p>
+
+      <button class="btn" data-id="KALÉIDO"
+      onclick="addToCart('KALÉIDO', 3500,'KALÉIDO')">
+        Agregar al carrito
+      </button>
+    </div>
+
+      <div class="producto-card" 
+      data-color="rojo" data-estacion="verano" data-ocasion="casual">
+      <img src="Hupil/h10.PNG">
+      <h3>SENDERO</h3>
+      <p class="precio">$1450 MXN</p>
+      <p class="descripcion">Blanco de algodón con bordado floral vertical. Minimalista, fresca y profundamente artesanal..</p>
+
+      <button class="btn" data-id="SENDERO"
+      onclick="addToCart('SENDERO', 1450,'SENDERO')">
+        Agregar al carrito
+      </button>
+    </div>
+
+
+      <div class="producto-card" 
+      data-color="rojo" data-estacion="verano" data-ocasion="casual">
+      <img src="Hupil/h11.PNG">
+      <h3>NOCTURNA</h3>
+      <p class="precio">$2450 MXN</p>
+      <p class="descripcion">Vestido tradicional en color blanco con bordado central de alto contraste. Inspirada en la noche oaxaqueña y su riqueza textil..</p>
+
+      <button class="btn" data-id="NOCTURNA"
+      onclick="addToCart('NOCTURNA', 2450,'NOCTURNA')">
+        Agregar al carrito
+      </button>
+    </div>
+
+
+      <div class="producto-card" 
+      data-color="rojo" data-estacion="verano" data-ocasion="casual">
+      <img src="Hupil/h12.PNG">
+      <h3>UMBRA FLORAL</h3>
+      <p class="precio">$3500 MXN</p>
+      <p class="descripcion">Huipil de tela negra artesanal con bordados florales vibrantes en mangas y laterales. Un contraste poderoso entre elegancia y tradición..</p>
+
+      <button class="btn" data-id="UMBRA FLORAL"
+      onclick="addToCart('UMBRA FLORAL', 3500,'UMBRA FLORAL')">
+        Agregar al carrito
+      </button>
+    </div>
+
+
+      <div class="producto-card" 
+      data-color="rojo" data-estacion="verano" data-ocasion="casual">
+      <img src="Hupil/h13.PNG">
+      <h3>VERTIENTE</h3>
+      <p class="precio">$2000 MXN</p>
+      <p class="descripcion">Huipil en tela blanca con bordado floral vertical que fluye como un río de color. Estiliza la silueta y celebra el trabajo hecho a mano.</p>
+
+      <button class="btn" data-id="VERTIENTE"
+      onclick="addToCart('VERTIENTE', 2000,'VERTIENTE')">
+        Agregar al carrito
+      </button>
+    </div>
+
+
+
+      <div class="producto-card" 
+      data-color="rojo" data-estacion="verano" data-ocasion="casual">
+      <img src="Hupil/h14.PNG">
+      <h3>RAÍZ VIVA</h3>
+      <p class="precio">$2500 MXN</p>
+      <p class="descripcion">Huipil de algodón natural con bordados coloridos inspirados en la tierra y la herencia textil. Auténtica, fresca y atemporal.</p>
+
+      <button class="btn" data-id="RAÍZ VIVA"
+      onclick="addToCart('RAÍZ VIVA', 2500,'RAÍZ VIVA')">
+        Agregar al carrito
+      </button>
+    </div>
+
+
+      <div class="producto-card" 
+      data-color="rojo" data-estacion="verano" data-ocasion="casual">
+      <img src="Hupil/h15.PNG">
+      <h3>FLOR DE ORIGEN</h3>
+      <p class="precio">$4300 MXN</p>
+      <p class="descripcion">Huipil blanco con bordado central lleno de color y simbolismo. Una pieza que honra las raíces culturales con delicadeza.</p>
+
+      <button class="btn" data-id="FLOR DE ORIGEN"
+      onclick="addToCart('FLOR DE ORIGEN', 4300,'FLOR DE ORIGEN')">
+        Agregar al carrito
+      </button>
+    </div>
+
+      <div class="producto-card" 
+      data-color="rojo" data-estacion="verano" data-ocasion="casual">
+      <img src="Hupil/h16.PNG">
+      <h3>TIERRA SERENA</h3>
+      <p class="precio">$5000 MXN</p>
+      <p class="descripcion">Huipil artesanal en tonos naturales con bordados sutiles y detalles laterales. Minimalismo tradicional para un estilo consciente.</p>
+
+      <button class="btn" data-id="TIERRA SERENA"
+      onclick="addToCart('TIERRA SERENA', 5000,'TIERRA SERENA')">
+        Agregar al carrito
+      </button>
+    </div>
+
+
+      <div class="producto-card" 
+      data-color="rojo" data-estacion="verano" data-ocasion="casual">
+      <img src="Hupil/h17.PNG">
+      <h3>FUEGO NOCTURNO</h3>
+      <p class="precio">$3400 MXN</p>
+      <p class="descripcion">Huipil en tela negra con bordado floral intenso y luminoso. Inspirada en las fiestas y noches tradicionales del sur de México.</p>
+
+      <button class="btn" data-id="FUEGO NOCTURNO"
+      onclick="addToCart('FUEGO NOCTURNO', 3400,'FUEGO NOCTURNO')">
+        Agregar al carrito
+      </button>
+    </div>
+
+
+      <div class="producto-card" 
+      data-color="rojo" data-estacion="verano" data-ocasion="casual">
+      <img src="Hupil/h2.jpg">
+      <h3>PULSO ROJO</h3>
+      <p class="precio">$6700 MXN</p>
+      <p class="descripcion">Huipil artesanal con bordado geométrico en tonos intensos. Tradición y fuerza en una sola pieza.</p>
+
+      <button class="btn" data-id="PULSO ROJO"
+      onclick="addToCart('PULSO ROJO', 6700,'PULSO ROJO')">
+        Agregar al carrito
+      </button>
+    </div>
+
+      <div class="producto-card" 
+      data-color="rojo" data-estacion="verano" data-ocasion="casual">
+      <img src="Hupil/h2.webp">
+      <h3>VERDE FESTIVO</h3>
+      <p class="precio">$4800 MXN</p>
+      <p class="descripcion">Huipil de algodón con bordado floral en verde y amarillo. Alegre, tradicional y llena de vida.</p>
+
+      <button class="btn" data-id="VERDE FESTIVO"
+      onclick="addToCart('VERDE FESTIVO', 4800,'VERDE FESTIVO')">
+        Agregar al carrito
+      </button>
+    </div>
+    <div class="producto-card" 
+      data-color="rojo" data-estacion="verano" data-ocasion="casual">
+      <img src="Hupil/h4.jpg">
+      <h3>TRAMA VIVA</h3>
+      <p class="precio">$3900 MXN</p>
+      <p class="descripcion">Huipil bordada a mano con diseño geométrico multicolor. Textura visual y herencia cultural.</p>
+
+      <button class="btn" data-id="TRAMA VIVA"
+      onclick="addToCart('TRAMA VIVA', 3900,'TRAMA VIVA')">
+        Agregar al carrito
+      </button>
+    </div>
+    <div class="producto-card" 
+      data-color="rojo" data-estacion="verano" data-ocasion="casual">
+      <img src="Hupil/h5.PNG">
+      <h3>ÍNDIGO LÚMEN</h3>
+      <p class="precio">$5200 MXN</p>
+      <p class="descripcion">Huipil morada con bordado sutil repetitivo. Elegante, ligera y versátil.</p>
+
+      <button class="btn"data-id="ÍNDIGO LÚMEN"
+       onclick="addToCart('ÍNDIGO LÚMEN', 5200,'ÍNDIGO LÚMEN')">
+        Agregar al carrito
+      </button>
+    </div>
+    <div class="producto-card" 
+      data-color="rojo" data-estacion="verano" data-ocasion="casual">
+      <img src="Hupil/h6.PNG">
+      <h3>CONSTELACIÓN</h3>
+      <p class="precio">$3900 MXN</p>
+      <p class="descripcion">Huipil oscura con pequeños bordados coloridos. Inspirada en el cielo nocturno.</p>
+
+      <button class="btn"data-id="CONSTELACIÓN"
+       onclick="addToCart('CONSTELACIÓN', 3900,'CONSTELACIÓN')">
+        Agregar al carrito
+      </button>
+    </div>
+    <div class="producto-card" 
+      data-color="rojo" data-estacion="verano" data-ocasion="casual">
+      <img src="Hupil/h7.PNG">
+      <h3>JARDÍN NOCTURNO</h3>
+      <p class="precio">$4100 MXN</p>
+      <p class="descripcion">Huipil negra con bordado floral central vibrante. Contraste y tradición artesanal.</p>
+
+      <button class="btn" data-id="JARDÍN NOCTURNO"
+      onclick="addToCart('JARDÍN NOCTURNO', 4100,'JARDÍN NOCTURNO')">
+        Agregar al carrito
+      </button>
+    </div>
+
+
+  </div>
+</section>
+
+<div id="modal-seleccion" class="modal-overlay" style="display:none; position:fixed; top:0; left:0; width:100%; height:100%; background:rgba(0,0,0,0.9); z-index:20000; justify-content:center; align-items:center; backdrop-filter: blur(8px);">
+  <div class="modal-content" style="background:#121212; padding:30px; border-radius:25px; width:340px; text-align:center; border: 2px solid #ffd700; animation: goldGlow 2s infinite alternate;">
+    
+    <img id="modal-img" src="" alt="Vista previa" style="width:180px; height:180px; object-fit:cover; border-radius:15px; margin-bottom:15px; border: 2px solid #ffd700; box-shadow: 0 0 15px #ffd700;">
+    
+    <h3 id="modal-titulo" style="margin-bottom:15px; color:#fff; text-shadow: 0 0 10px #ffd700; font-size: 1.4rem;">Producto</h3>
+    
+    <div style="margin-bottom:15px; text-align:left; color: white;">
+      <label style="font-weight:bold; font-size:14px; color: #ffd700;">Selecciona Talla:</label>
+      <select id="modal-talla" class="modal-input-oro">
+        <option value="CH">Exra Chica (XCH)</option>
+        <option value="CH">Chica (CH)</option>
+        <option value="M">Mediana (M)</option>
+        <option value="G">Grande (G)</option>
+        <option value="XG">Extra Grande (XG)</option>
+      </select>
+    </div>
+
+    <div style="margin-bottom:20px; text-align:left; color: white;">
+      <label style="font-weight:bold; font-size:14px; color: #ffd700;">Cantidad:</label>
+      <input type="number" id="modal-cantidad" value="1" min="1" class="modal-input-oro">
+    </div>
+
+    <div style="display:flex; gap:12px;">
+      <button onclick="cerrarModal()" class="btn-modal-oro">Cancelar</button>
+      <button id="btn-confirmar-modal" class="btn-modal-oro">Aceptar</button>
+    </div>
+  </div>
+</div>
+
+<footer class="pie-pagina">
+  <p>&copy; 2026 NiKuelitaNotal. No es una compra, es un legado artesanal.</p>
+</footer>
+<!-- SCRIPT -->
+ <script>
+/* ====== STORAGE E INVENTARIO INICIAL ====== */
+const stockInicial = {
+    "Istmeña Flor de Mayo": 3,
+    "ROJA TIERRA": 2,
+    "AVIA": 5,
+    "KALÉIDO": 2,
+    "SENDERO": 4,
+    "NOCTURNA": 3,
+    "UMBRA FLORAL": 2,
+    "VERTIENTE": 4,
+    "RAÍZ VIVA": 3,
+    "FLOR DE ORIGEN": 1,
+    "TIERRA SERENA": 2,
+    "FUEGO NOCTURNO": 3,
+    "PULSO ROJO": 1,
+    "VERDE FESTIVO": 3,
+    "TRAMA VIVA": 2,
+    "ÍNDIGO LÚMEN": 4,
+    "CONSTELACIÓN": 3,
+    "JARDÍN NOCTURNO": 2
+
+};
+
+/* ====== PERSISTENCIA DE DATOS (LOCALSTORAGE) ====== */
+// Usaremos una sola clave: "VERMAS_DATOS"
+let cart = JSON.parse(localStorage.getItem("cart")) || [];
+let inventarioActual = JSON.parse(localStorage.getItem("inventario_huipiles")) || stockInicial;
+let productoPendiente = null;
+
+function guardarEnStorage() {
+    localStorage.setItem("cart", JSON.stringify(cart));
+    localStorage.setItem("inventario_huipiles", JSON.stringify(inventarioActual));
+    
+}
+
+/* ====== CARRITO ====== */
+function renderCart() {
+    const items = document.querySelector(".cart-items");
+    const totalEl = document.querySelector(".cart-total");
+    const countEl = document.getElementById("cart-count");
+
+    if(!items) return;
+
+    items.innerHTML = "";
+    let total = 0;
+
+    cart.forEach((item, index) => {
+        items.innerHTML += `
+           <div class="cart-item" style="display:flex; justify-content:space-between; align-items:center; margin-bottom:10px; border-bottom:1px solid #eee; padding-bottom:5px;">
+                <div style="text-align:left;">
+                    <div style="font-weight:bold; font-size:14px;">${item.nombre}</div>
+                    <small style="color:#777;">Cant: ${item.cantidad}</small>
+                </div>
+                <strong>$${item.precioTotal}</strong>
+                <button class="eliminar" onclick="removeItem(${index}, '${item.id}', ${item.cantidad})" style="background:none; border:none; color:red; cursor:pointer; font-size:16px;">✖</button>
+            </div>
+        `;
+        total += item.precioTotal;
+    });
+
+   totalEl.textContent = `Total: $${total} MXN`;
+    if(countEl) countEl.textContent = cart.length;
+}
+
+/* ====== LÓGICA DEL MODAL ====== */
+// Modificado para detectar la imagen automáticamente
+function addToCart(nombre, precio, id) {
+    const stock = inventarioActual[id] || 0;
+    
+    if (stock > 0) {
+        productoPendiente = { nombre, precio, id, stockMax: stock };
+        
+        // --- BUSCAR FOTO AUTOMÁTICAMENTE ---
+        // Buscamos el botón que se presionó
+        const btnPresionado = event.target;
+        // Buscamos la imagen dentro de la misma "producto-card"
+        const imagenProducto = btnPresionado.closest('.producto-card').querySelector('img').src;
+        
+        // Asignar datos al modal
+        document.getElementById("modal-img").src = imagenProducto;
+        document.getElementById("modal-titulo").textContent = nombre;
+        document.getElementById("modal-cantidad").max = stock;
+        document.getElementById("modal-cantidad").value = 1;
+        
+        document.getElementById("modal-seleccion").style.display = "flex";
+    }
+}
+
+function cerrarModal() {
+    document.getElementById("modal-seleccion").style.display = "none";
+    productoPendiente = null;
+}
+
+function confirmarSeleccion() {
+    if (!productoPendiente) return;
+
+    const talla = document.getElementById("modal-talla").value;
+    const cantidad = parseInt(document.getElementById("modal-cantidad").value);
+
+    if (cantidad > productoPendiente.stockMax || cantidad <= 0) {
+        alert("Cantidad no válida o superior al stock disponible.");
+        return;
+    }
+
+    inventarioActual[productoPendiente.id] -= cantidad;
+
+    cart.push({
+        nombre: `${productoPendiente.nombre} (Talla ${talla})`,
+        precioIndividual: productoPendiente.precio,
+        precioTotal: productoPendiente.precio * cantidad,
+        id: productoPendiente.id,
+        cantidad: cantidad,
+        talla: talla
+    });
+
+    guardarEnStorage();
+    showToast(`${cantidad}x ${productoPendiente.nombre} añadido`);
+    renderCart();
+    actualizarBotonesYStock();
+    cerrarModal();
+}
+
+/* ====== ELIMINAR PRODUCTO ====== */
+function removeItem(index, id, cantidad) {
+    if (inventarioActual[id] !== undefined) {
+        inventarioActual[id] += cantidad;
+    }
+    cart.splice(index, 1);
+    guardarEnStorage();
+    renderCart();
+    actualizarBotonesYStock();
+}
+
+/* ====== ACTUALIZAR INTERFAZ ====== */
+function actualizarBotonesYStock() {
+    document.querySelectorAll(".producto-card").forEach(card => {
+        const btn = card.querySelector("button[data-id]");
+        if(!btn) return;
+        
+        const id = btn.dataset.id;
+        const stock = inventarioActual[id] !== undefined ? inventarioActual[id] : 0;
+
+        let badge = card.querySelector(".stock-badge");
+        if (!badge) {
+            badge = document.createElement("div");
+            badge.className = "stock-badge";
+            badge.style.cssText = "position:absolute; top:10px; right:10px; background:#af19f5; color:white; padding:4px 10px; border-radius:15px; font-size:11px; font-weight:bold; z-index:5;";
+            card.style.position = "relative";
+            card.appendChild(badge);
+        }
+
+        if (stock > 0) {
+            card.style.filter = "none";
+            badge.textContent = `${stock} disponibles`;
+            badge.style.background = stock <= 2 ? "#ff4757" : "#af19f5";
+            btn.textContent = "Agregar al carrito";
+            btn.disabled = false;
+            btn.style.opacity = "1";
+        } else {
+            card.style.filter = "grayscale(1)";
+            badge.textContent = "Agotado";
+            badge.style.background = "#555";
+            btn.textContent = "No disponible";
+            btn.disabled = true;
+            btn.style.opacity = "0.5";
+        }
+    });
+}
+
+/* ====== NOTIFICACIONES ====== */
+function showToast(nombre) {
+    let container = document.getElementById('toast-container') || (function() {
+        let c = document.createElement('div'); c.id = 'toast-container';
+        c.style.cssText = "position:fixed; bottom:20px; right:20px; z-index:10000;";
+        document.body.appendChild(c); return c;
+    })();
+    const toast = document.createElement('div');
+    toast.style.cssText = "background:#333; color:white; padding:12px 20px; border-radius:8px; margin-top:10px; border-left:5px solid #af19f5; box-shadow: 0 4px 10px rgba(0,0,0,0.2);";
+    toast.innerHTML = `✨ <b>${nombre}</b>`;
+    container.appendChild(toast);
+    setTimeout(() => { toast.remove(); }, 2500);
+}
+
+function toggleCart() {
+    document.getElementById("cart-panel").classList.toggle("open");
+}
+
+document.addEventListener("DOMContentLoaded", () => {
+    renderCart();
+    actualizarBotonesYStock();
+    document.getElementById("btn-confirmar-modal").onclick = confirmarSeleccion;
+});
+</script>
+
+</body>
+</html>

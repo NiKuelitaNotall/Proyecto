@@ -1,0 +1,531 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="stylesheet" href="guayaberas.css">
+  <title>guayaberas</title>
+</head>
+
+<body>
+
+<!-- NAV -->
+<nav class="navbar">
+  <a href="index.html">
+    <img class="logo" src="logop.png" alt="logo">
+  </a>
+
+  <ul class="nav-links">
+    <li><a href="rop.html">Dama</a></li>
+     <li><a href="huipiles.html">Huipiles</a></li>
+      <li><a href="guayaberas.html">Guayaberas</a></li>
+    <li><a href="manu.html">Manualidades</a></li>
+    <li><a href="ves.html">Vestidos XV</a></li>
+    <li><a href="ale.html">Alebrijes</a></li>
+    
+    <li class="cart-icon" onclick="toggleCart()">
+      🛒 <span id="cart-count">0</span>
+    </li>
+  </ul>
+</nav>
+
+<div class="top-bar">
+    <div class="carousel-text">
+      <p>✨ Estilo que rompe esquemas.</p>
+      <p>🌸 Viste lo inesperado.</p>
+      <p>🎁 Porque el futuro del estilo ya llegó.</p>
+      <p>💜 Deja que tu ropa hable por ti.</p>
+    </div>
+  </div>
+<!-- CARRITO -->
+<div class="cart-panel" id="cart-panel" style="background-color: #121212; color: white; border-left: 2px solid #ffd700;">
+  <span class="cerrar-cart" onclick="toggleCart()" style="color: #ffd700;">✖</span>
+  <h3 style="color: #ffd700; font-family: serif; border-bottom: 1px solid #333; padding-bottom: 10px;">Tu carrito 🛍️</h3>
+  <div class="cart-items"></div>
+  <div class="cart-total" style="color: #ffd700; font-weight: bold; font-size: 1.2rem; margin-top: 20px;">Total: $0 MXN</div>
+  <br>
+  <a href="formulario.html" style="background-color: #ffd700; color: #000; padding: 15px 25px; text-decoration: none; border-radius: 8px; font-weight: bold; text-align: center; display: block; box-shadow: 0 4px 10px rgba(255, 215, 0, 0.2);">
+    Proceder al Envío
+  </a>
+</div>
+<!-- PRODUCTOS -->
+<section class="productos">
+  <h2 class="section-title">Tradición y elegancia en cada puntada</h2>
+
+  <div class="grid-productos">
+
+    <!-- EJEMPLO DE PRODUCTO CORREGIDO -->
+    <div class="producto-card" 
+      data-color="rojo" data-estacion="verano" data-ocasion="casual">
+      <img src="guyaberas/1.webp">
+      <h3>Guayabera Cenit Maya</h3>
+      <p class="precio">$650 MXN</p>
+      <p class="descripcion">Guayabera azul claro con bordado tradicional vertical, ideal para un estilo fresco y elegante.</p>
+
+      <button class="btn" data-id="Guayabera Cenit Maya"
+      onclick="addToCart('Guayabera Cenit Maya', 4650,'Guayabera Cenit Maya')">
+        Agregar al carrito
+      </button>
+    </div>
+
+      <div class="producto-card" 
+      data-color="rojo" data-estacion="verano" data-ocasion="casual">
+      <img src="guyaberas/2">
+      <h3>Guayabera Selva Viva</h3>
+      <p class="precio">$800 MXN</p>
+      <p class="descripcion">Diseño blanco con bordado multicolor inspirado en la naturaleza tropical; ligera y moderna.</p>
+
+      <button class="btn" data-id="Guayabera Selva Viva"
+      onclick="addToCart('Guayabera Selva Viva', 800,'Guayabera Selva Viva')">
+        Agregar al carrito
+      </button>
+    </div>
+
+      <div class="producto-card" 
+      data-color="rojo" data-estacion="verano" data-ocasion="casual">
+      <img src="guyaberas/3.webp">
+      <h3>Guayabera Noche Ancestral</h3>
+      <p class="precio">$720 MXN</p>
+      <p class="descripcion">Guayabera azul marino con bordado artesanal en contraste, perfecta para eventos nocturnos.</p>
+
+      <button class="btn" data-id="Guayabera Noche Ancestral"
+      onclick="addToCart('Guayabera Noche Ancestral', 720)">
+        Agregar al carrito
+      </button>
+    </div>
+
+
+      <div class="producto-card" 
+      data-color="rojo" data-estacion="verano" data-ocasion="casual">
+      <img src="guyaberas/4.webp">
+      <h3>Guayabera Turquesa </h3>
+      <p class="precio">$930 MXN</p>
+      <p class="descripcion">Blanco clásico con bordado geométrico en tonos turquesa; tradición con carácter..</p>
+
+      <button class="btn" data-id="Guayabera Turquesa"
+      onclick="addToCart('Guayabera Turquesa', 930,'Guayabera Turquesa')">
+        Agregar al carrito
+      </button>
+    </div>
+
+      <div class="producto-card" 
+      data-color="rojo" data-estacion="verano" data-ocasion="casual">
+      <img src="guyaberas/5">
+      <h3>Guayabera Flor de Maíz</h3>
+      <p class="precio">$740 MXN</p>
+      <p class="descripcion">Diseño en tono marfil con bordado floral artesanal que resalta la herencia cultural.</p>
+
+      <button class="btn"data-id="Guayabera Flor de Maíz"
+       onclick="addToCart('Guayabera Flor de Maíz', 740,'Guayabera Flor de Maíz')">
+        Agregar al carrito
+      </button>
+    </div>
+
+
+      <div class="producto-card" 
+      data-color="rojo" data-estacion="verano" data-ocasion="casual">
+      <img src="guyaberas/6">
+      <h3>Guayabera Brisa del Caribe</h3>
+      <p class="precio">$1650 MXN</p>
+      <p class="descripcion">Azul claro con bordado vertical en colores suaves; cómoda, fresca y versátil.</p>
+
+      <button class="btn" data-id="Guayabera Brisa del Caribe"
+      onclick="addToCart('Guayabera Brisa del Caribe', 1650,'Guayabera Brisa del Caribe')">
+        Agregar al carrito
+      </button>
+    </div>
+
+
+      <div class="producto-card" 
+      data-color="rojo" data-estacion="verano" data-ocasion="casual">
+      <img src="guyaberas/7">
+      <h3>Guayabera Camino del Sol</h3>
+      <p class="precio">$1890 MXN</p>
+      <p class="descripcion">Guayabera beige con bordado multicolor sutil, ideal para un look relajado y auténtico.</p>
+
+      <button class="btn" data-id="Guayabera Camino del Sol"
+      onclick="addToCart('Guayabera Camino del Sol', 1890,'Guayabera Camino del Sol')">
+        Agregar al carrito
+      </button>
+    </div>
+
+
+      <div class="producto-card" 
+      data-color="rojo" data-estacion="verano" data-ocasion="casual">
+      <img src="guyaberas/OIP (1).webp">
+      <h3>Guayabera Tierra Coral</h3>
+      <p class="precio">$1100 MXN</p>
+      <p class="descripcion">Diseño en tono coral con bordado tradicional vertical; fresca, llamativa y elegante.</p>
+
+      <button class="btn" data-id="Guayabera Tierra Coral"
+      onclick="addToCart('Guayabera Tierra Coral', 1100,'Guayabera Tierra Coral')">
+        Agregar al carrito
+      </button>
+    </div>
+
+
+
+      <div class="producto-card" 
+      data-color="rojo" data-estacion="verano" data-ocasion="casual">
+      <img src="guyaberas/OIP (10).webp">
+      <h3>Guayabera Fuego Nocturno</h3>
+      <p class="precio">$1950 MXN</p>
+      <p class="descripcion">Guayabera negra con bordado artesanal multicolor, pensada para destacar con estilo.</p>
+
+      <button class="btn" data-id="Guayabera Fuego Nocturno"
+      onclick="addToCart('Guayabera Fuego Nocturno', 1950,'Guayabera Fuego Nocturno')">
+        Agregar al carrito
+      </button>
+    </div>
+
+
+      <div class="producto-card" 
+      data-color="rojo" data-estacion="verano" data-ocasion="casual">
+      <img src="guyaberas/guayabera7">
+      <h3>Guayabera Selva Clara</h3>
+      <p class="precio">$1890 MXN</p>
+      <p class="descripcion">Blanco clásico con bordado vibrante inspirado en la naturaleza; ligera y contemporánea.</p>
+
+      <button class="btn" data-id="Guayabera Selva Clara"
+      onclick="addToCart('Guayabera Selva Clara', 1890,'Guayabera Selva Clara')">
+        Agregar al carrito
+      </button>
+    </div>
+
+      <div class="producto-card" 
+      data-color="rojo" data-estacion="verano" data-ocasion="casual">
+      <img src="guyaberas/OIP (3).webp">
+      <h3>Guayabera Alba Tradicional</h3>
+      <p class="precio">$2670 MXN</p>
+      <p class="descripcion">Guayabera blanca de manga larga con bordado discreto; elegancia atemporal.</p>
+
+      <button class="btn" data-id="Guayabera Alba Tradicional"
+      onclick="addToCart('Guayabera Alba Tradicional', 2670,'Guayabera Alba Tradicional')">
+        Agregar al carrito
+      </button>
+    </div>
+
+
+      <div class="producto-card" 
+      data-color="rojo" data-estacion="verano" data-ocasion="casual">
+      <img src="guyaberas/OIP (4).webp">
+      <h3>Guayabera Mar de Jade</h3>
+      <p class="precio">$1920 MXN</p>
+      <p class="descripcion">Diseño en tono turquesa con bordado fino; fresca, sofisticada y versátil.</p>
+
+      <button class="btn" data-id="Guayabera Mar de Jade"
+      onclick="addToCart('Guayabera Mar de Jade', 1920,'Guayabera Mar de Jade')">
+        Agregar al carrito
+      </button>
+    </div>
+
+
+      <div class="producto-card" 
+      data-color="rojo" data-estacion="verano" data-ocasion="casual">
+      <img src="guyaberas/guayabera1">
+      <h3>Guayabera Selva Festiva</h3>
+      <p class="precio">$2590 MXN</p>
+      <p class="descripcion">Guayabera blanca de manga corta con bordado multicolor vibrante; fresca y alegre.</p>
+
+      <button class="btn" data-id="Guayabera Selva Festiva"
+      onclick="addToCart('Guayabera Selva Festiva', 2590,'Guayabera Selva Festiva')">
+        Agregar al carrito
+      </button>
+    </div>
+
+      <div class="producto-card" 
+      data-color="rojo" data-estacion="verano" data-ocasion="casual">
+      <img src="guyaberas/OIP (6).webp">
+      <h3>Guayabera Raíz Dorada</h3>
+      <p class="precio">$1200 MXN</p>
+      <p class="descripcion">Guayabera blanca bordada a mano con detalles tradicionales y elegantes.</p>
+
+      <button class="btn"data-id="Guayabera Raíz Dorada"
+       onclick="addToCart('Guayabera Raíz Dorada', 1200,'Guayabera Raíz Dorada')">
+        Agregar al carrito
+      </button>
+    </div>
+
+    <div class="producto-card" 
+      data-color="rojo" data-estacion="verano" data-ocasion="casual">
+      <img src="guyaberas/OIP (7).webp">
+      <h3>Blusa Tradicional</h3>
+      <p class="precio">$1900 MXN</p>
+      <p class="descripcion">Blusa bordada a mano.</p>
+
+      <button class="btn" data-id="Blusa Tradicional"
+      onclick="addToCart('Blusa Tradicional', 1900,'Blusa Tradicional')">
+        Agregar al carrito
+      </button>
+    </div>
+    <div class="producto-card" 
+      data-color="rojo" data-estacion="verano" data-ocasion="casual">
+      <img src="guyaberas/guayabera4">
+      <h3>Guayabera Flor de Tradición</h3>
+      <p class="precio">$1920 MXN</p>
+      <p class="descripcion">Guayabera clara con bordado floral vibrante que celebra la artesanía mexicana.</p>
+
+      <button class="btn" data-id="Guayabera Flor de Tradición"
+      onclick="addToCart('Guayabera Flor de Tradición', 1920,'Guayabera Flor de Tradición')">
+        Agregar al carrito
+      </button>
+    </div>
+    <div class="producto-card" 
+      data-color="rojo" data-estacion="verano" data-ocasion="casual">
+      <img src="guyaberas/OIP (9).webp">
+      <h3>Guayabera de Noche</h3>
+      <p class="precio">$1500 MXN</p>
+      <p class="descripcion">Guayabera negra bordada a mano, sofisticada y con carácter.</p>
+
+      <button class="btn"data-id="Guayabera de Noche"
+       onclick="addToCart('Guayabera de Noche', 1500,'Guayabera de Noche')">
+        Agregar al carrito
+      </button>
+    </div>
+    <div class="producto-card" 
+      data-color="rojo" data-estacion="verano" data-ocasion="casual">
+      <img src="guyaberas/guayabera3">
+      <h3>Guayabera Cielo Maya</h3>
+      <p class="precio">$2900 MXN</p>
+      <p class="descripcion">Guayabera azul con bordado tradicional, fresca y moderna.</p>
+
+      <button class="btn" data-id="Guayabera Cielo Maya"
+      onclick="addToCart('Guayabera Cielo Maya', 2900,'Guayabera Cielo Maya')">
+        Agregar al carrito
+      </button>
+    </div>
+    <div class="producto-card" 
+      data-color="rojo" data-estacion="verano" data-ocasion="casual">
+      <img src="guyaberas/guayabera5">
+      <h3>Guayabera Nieve Bordada</h3>
+      <p class="precio">$1200 MXN</p>
+      <p class="descripcion">Guayabera blanca de manga larga con bordado sutil y elegante.</p>
+
+      <button class="btn" data-id="Guayabera Nieve Bordada"
+      onclick="addToCart('Guayabera Nieve Bordada', 1200,'Guayabera Nieve Bordada')">
+        Agregar al carrito
+      </button>
+    </div>
+    <div class="producto-card" 
+      data-color="rojo" data-estacion="verano" data-ocasion="casual">
+      <img src="guyaberas/guayabera2">
+      <h3>Guayabera Fuego Tradicional</h3>
+      <p class="precio">$2650 MXN</p>
+      <p class="descripcion">Guayabera en tono oscuro con bordado rojo intenso, fuerte y auténtica.</p>
+
+      <button class="btn" data-id="Guayabera Fuego Tradicional"
+      onclick="addToCart('Guayabera Fuego Tradicional', 2650,'Guayabera Fuego Tradicional')">
+        Agregar al carrito
+      </button>
+    </div>
+    <div class="producto-card" 
+      data-color="rojo" data-estacion="verano" data-ocasion="casual">
+      <img src="guyaberas/guayabera6">
+      <h3>Guayabera Brisa Colonial</h3>
+      <p class="precio">$2500 MXN</p>
+      <p class="descripcion">Guayabera clara con bordado delicado en tonos suaves, ligera y refinada.</p>
+
+      <button class="btn"data-id="Guayabera Brisa Colonial"
+       onclick="addToCart('Guayabera Brisa Colonial', 2500,'Guayabera Brisa Colonial')">
+        Agregar al carrito
+      </button>
+    </div>
+  </div>
+</section>
+
+<div id="modal-seleccion" class="modal-overlay" style="display:none; position:fixed; top:0; left:0; width:100%; height:100%; background:rgba(0,0,0,0.85); z-index:20000; justify-content:center; align-items:center; backdrop-filter: blur(10px);">
+  <div class="modal-content" style="background:#121212; padding:30px; border-radius:20px; width:90%; max-width:350px; text-align:center; border: 2px solid #ffd700; box-shadow: 0 0 25px rgba(255, 215, 0, 0.3);">
+    
+    <img id="modal-img" src="" alt="Vista previa" style="width:100%; max-height:220px; object-fit:cover; border-radius:12px; margin-bottom:15px; border: 1px solid #ffd700;">
+    
+    <h3 id="modal-titulo" style="margin-bottom:15px; color:#ffd700; font-family: serif; font-size: 1.4rem;">Producto</h3>
+    
+    <div style="margin-bottom:15px; text-align:left;">
+      <label style="font-weight:bold; font-size:12px; color: #ffd700; display:block; margin-bottom:5px; text-transform: uppercase;">Selecciona Talla:</label>
+      <select id="modal-talla" style="width:100%; padding:10px; border-radius:8px; background:#222; color:white; border:1px solid #444; outline:none;">
+        <option value="XCH">Extra Chica (XCH)</option>
+        <option value="CH">Chica (CH)</option>
+        <option value="M">Mediana (M)</option>
+        <option value="G">Grande (G)</option>
+        <option value="XG">Extra Grande (XG)</option>
+      </select>
+    </div>
+
+    <div style="margin-bottom:20px; text-align:left;">
+      <label style="font-weight:bold; font-size:12px; color: #ffd700; display:block; margin-bottom:5px; text-transform: uppercase;">Cantidad:</label>
+      <input type="number" id="modal-cantidad" value="1" min="1" style="width:100%; padding:10px; border-radius:8px; background:#222; color:white; border:1px solid #444; box-sizing: border-box;">
+    </div>
+
+    <div style="display:flex; gap:10px;">
+      <button onclick="cerrarModal()" style="flex:1; padding:12px; border-radius:8px; border:1px solid #555; background:transparent; color:white; cursor:pointer; font-weight:bold;">Cancelar</button>
+      <button id="btn-confirmar-modal" style="flex:1; padding:12px; border-radius:8px; border:none; background:#ffd700; color:black; cursor:pointer; font-weight:bold;">Confirmar</button>
+    </div>
+  </div>
+</div>
+
+<script>
+/* ====== STOCK E INVENTARIO INICIAL ====== */
+const stockInicial = {
+    "Guayabera Cenit Maya": 4, "Guayabera Selva Viva": 3, "Guayabera Noche Ancestral": 5,
+    "Guayabera Turquesa": 3, "Guayabera Flor de Maíz": 4, "Guayabera Brisa del Caribe": 2,
+    "Guayabera Camino del Sol": 5, "Guayabera Tierra Coral": 3, "Guayabera Fuego Nocturno": 2,
+    "Guayabera Selva Clara": 4, "Guayabera Alba Tradicional": 2, "Guayabera Mar de Jade": 3,
+    "Guayabera Selva Festiva": 5, "Guayabera Raíz Dorada": 4, "Blusa Tradicional": 3,
+    "Guayabera Flor de Tradición": 2, "Guayabera de Noche": 4, "Guayabera Cielo Maya": 3,
+    "Guayabera Nieve Bordada": 5, "Guayabera Fuego Tradicional": 2, "Guayabera Brisa Colonial": 4
+};
+
+/* ====== PERSISTENCIA DE DATOS ====== */
+let cart = JSON.parse(localStorage.getItem("cart")) || [];
+let inventarioActual = JSON.parse(localStorage.getItem("inventario_guayaberas")) || stockInicial;
+let productoPendiente = null;
+
+function guardarEnStorage() {
+    localStorage.setItem("cart", JSON.stringify(cart));
+    localStorage.setItem("inventario_guayaberas", JSON.stringify(inventarioActual));
+}
+
+/* ====== CARRITO (ESTILO DAMA) ====== */
+function renderCart() {
+    const items = document.querySelector(".cart-items");
+    const totalEl = document.querySelector(".cart-total");
+    const countEl = document.getElementById("cart-count");
+    if(!items) return;
+
+    items.innerHTML = "";
+    let total = 0;
+
+    cart.forEach((item, index) => {
+        items.innerHTML += `
+            <div class="cart-item" style="display:flex; justify-content:space-between; align-items:center; margin-bottom:10px; border-bottom:1px solid #333; padding-bottom:5px;">
+                <div style="text-align:left;">
+                    <div style="font-weight:bold; font-size:14px; color:white;">${item.nombre}</div>
+                    <small style="color:#aaa;">Cant: ${item.cantidad}</small>
+                </div>
+                <strong style="color:#ffd700;">$${item.precioTotal}</strong>
+                <button onclick="removeItem(${index}, '${item.id}', ${item.cantidad})" style="background:none; border:none; color:#ff4757; cursor:pointer; font-size:16px;">✖</button>
+            </div>`;
+        total += item.precioTotal;
+    });
+
+    totalEl.textContent = `Total: $${total} MXN`;
+    if(countEl) countEl.textContent = cart.length;
+}
+
+/* ====== LÓGICA DEL MODAL ====== */
+function addToCart(nombre, precio, id) {
+    const stock = inventarioActual[id] || 0;
+    if (stock > 0) {
+        productoPendiente = { nombre, precio, id, stockMax: stock };
+        
+        // Detectar imagen automáticamente desde la card
+        const btn = event.target;
+        const imagenProducto = btn.closest('.producto-card').querySelector('img').src;
+        
+        document.getElementById("modal-img").src = imagenProducto;
+        document.getElementById("modal-titulo").textContent = nombre;
+        document.getElementById("modal-cantidad").max = stock;
+        document.getElementById("modal-cantidad").value = 1;
+        document.getElementById("modal-seleccion").style.display = "flex";
+    }
+}
+
+function cerrarModal() {
+    document.getElementById("modal-seleccion").style.display = "none";
+    productoPendiente = null;
+}
+
+function confirmarSeleccion() {
+    if (!productoPendiente) return;
+
+    const talla = document.getElementById("modal-talla").value;
+    const cantidad = parseInt(document.getElementById("modal-cantidad").value);
+
+    if (cantidad > inventarioActual[productoPendiente.id] || cantidad <= 0) {
+        alert("Cantidad no válida o superior al stock.");
+        return;
+    }
+
+    inventarioActual[productoPendiente.id] -= cantidad;
+
+    cart.push({
+        nombre: `${productoPendiente.nombre} (${talla})`,
+        precioIndividual: productoPendiente.precio,
+        precioTotal: productoPendiente.precio * cantidad,
+        id: productoPendiente.id,
+        cantidad: cantidad
+    });
+
+    guardarEnStorage();
+    showToast(productoPendiente.nombre);
+    renderCart();
+    actualizarBotonesYStock();
+    cerrarModal();
+}
+
+/* ====== ELIMINAR Y ACTUALIZAR ====== */
+function removeItem(index, id, cantidad) {
+    if (inventarioActual[id] !== undefined) inventarioActual[id] += cantidad;
+    cart.splice(index, 1);
+    guardarEnStorage();
+    renderCart();
+    actualizarBotonesYStock();
+}
+
+function actualizarBotonesYStock() {
+    document.querySelectorAll(".producto-card").forEach(card => {
+        const btn = card.querySelector("button[data-id]");
+        if(!btn) return;
+        
+        const id = btn.dataset.id;
+        const stock = inventarioActual[id] !== undefined ? inventarioActual[id] : 0;
+
+        let badge = card.querySelector(".stock-badge");
+        if (!badge) {
+            badge = document.createElement("div");
+            badge.className = "stock-badge";
+            badge.style.cssText = "position:absolute; top:10px; right:10px; color:white; padding:4px 10px; border-radius:15px; font-size:11px; font-weight:bold; z-index:5;";
+            card.appendChild(badge);
+        }
+
+        if (stock > 0) {
+            badge.textContent = `${stock} disponibles`;
+            badge.style.background = stock <= 2 ? "#ff4757" : "#af19f5";
+            btn.textContent = "Agregar al carrito";
+            btn.disabled = false;
+        } else {
+            badge.textContent = "Agotado";
+            badge.style.background = "#555";
+            btn.textContent = "No disponible";
+            btn.disabled = true;
+        }
+    });
+}
+
+/* ====== UI Y NOTIFICACIONES ====== */
+function showToast(nombre) {
+    let container = document.getElementById('toast-container') || (function() {
+        let c = document.createElement('div'); c.id = 'toast-container';
+        c.style.cssText = "position:fixed; bottom:20px; right:20px; z-index:10000;";
+        document.body.appendChild(c); return c;
+    })();
+    const toast = document.createElement('div');
+    toast.style.cssText = "background:#ffd700; color:black; padding:12px 20px; border-radius:8px; margin-top:10px; font-weight:bold; box-shadow: 0 4px 12px rgba(0,0,0,0.4); animation: slideIn 0.3s ease-out;";
+    toast.innerHTML = `✨ ${nombre} añadido`;
+    container.appendChild(toast);
+    setTimeout(() => { toast.remove(); }, 2500);
+}
+
+function toggleCart() {
+    document.getElementById("cart-panel").classList.toggle("open");
+}
+
+document.addEventListener("DOMContentLoaded", () => {
+    renderCart();
+    actualizarBotonesYStock();
+    document.getElementById("btn-confirmar-modal").onclick = confirmarSeleccion;
+});
+</script>
+
+</body>
+</html>

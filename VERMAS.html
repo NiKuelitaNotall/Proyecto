@@ -1,0 +1,536 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="stylesheet" href="VERMAS.CSS">
+  <title>VERMAS</title>
+</head>
+
+<body>
+
+<!-- NAV -->
+<nav class="navbar">
+  <a href="index.html">
+    <img class="logo" src="logop.png" alt="logo">
+  </a>
+
+  <ul class="nav-links">
+   <ul class="nav-links">
+    <li><a href="rop.html">Dama</a></li>
+     <li><a href="huipiles.html">Huipiles</a></li>
+      <li><a href="guayaberas.html">Guayaberas</a></li>
+    <li><a href="manu.html">Manualidades</a></li>
+    <li><a href="ves.html">Vestidos XV</a></li>
+    <li><a href="ale.html">Alebrijes</a></li>
+    <li class="cart-icon" onclick="toggleCart()">
+      🛒 <span id="cart-count">0</span>
+    </li>
+  </ul>
+</nav>
+
+<div class="top-bar">
+    <div class="carousel-text">
+      <p>✨ Lo que esperabas, al precio que soñabas.</p>
+      <p>🌸 Ahorra mientras dure la temporada.</p>
+      <p>🎁 Ofertas de temporada que te harán sonreír.</p>
+      <p>💜 Compra ahora, disfruta todo el año</p>
+    </div>
+  </div>
+
+<!-- CARRITO -->
+<div class="cart-panel" id="cart-panel">
+  <span class="cerrar-cart" onclick="toggleCart()">✖</span>
+  <h3>Tu carrito 🛍️</h3>
+  <div class="cart-items"></div>
+  <div class="cart-total">Total: $0 MXN</div>
+  <a href="formulario.html" style="background-color: #6772e5; color: white; padding: 15px 25px; text-decoration: none; border-radius: 5px; font-weight: bold;">
+    Proceder al Envío
+  </a>
+</div>
+
+<!-- Stripe -->
+<!-- PRODUCTOS -->
+<section class="productos">
+  <h2 class="section-title">El pasado en el presente con estilo</h2>
+
+  <div class="grid-productos">
+
+    <!-- EJEMPLO DE PRODUCTO CORREGIDO -->
+    <div class="producto-card" 
+      data-color="rojo" data-estacion="verano" data-ocasion="casual">
+      <img src="Fotos de los productos/20260102_101011.jpg">
+      <h3>Morral Noche de Telar</h3>
+      <p class="precio">$120 MXN</p>
+      <p class="descripcion">Morral artesanal elaborado en telar tradicional en tonos negros y rojos que evocan la fuerza de la noche y la herencia cultural.</p>
+
+      <button class="btn" data-id="Morral Noche de Telar"
+      onclick="addToCart('Morral Noche de Telar', 120,'Morral Noche de Telar')">
+        Agregar al carrito
+      </button>
+    </div>
+
+      <div class="producto-card" 
+      data-color="rojo" data-estacion="verano" data-ocasion="casual">
+      <img src="Fotos de los productos/20260102_101114.jpg">
+      <h3>Blusa Caminos del Viento</h3>
+      <p class="precio">$350 MXN</p>
+      <p class="descripcion">Blusa con hombros descubiertos, decorada con bordado floralde colores vibrantes .</p>
+
+      <button class="btn" data-id="Blusa Caminos del Viento"
+      onclick="addToCart('Blusa Caminos del Viento', 350,'Blusa Caminos del Viento')">
+        Agregar al carrito
+      </button>
+    </div>
+
+      <div class="producto-card" 
+      data-color="rojo" data-estacion="verano" data-ocasion="casual">
+      <img src="ropa2/35891265-020b-4eea-a0a9-c73e10289ece.jpg">
+      <h3>Vestido primavera con Bordado floral</h3>
+      <p class="precio">$270 MXN</p>
+      <p class="descripcion">Vestido blanca estilo artesanal con bordado floral multicolor en la parte frontal. Confeccionada en tela ligera</p>
+
+      <button class="btn" data-id="Vestido primavera con Bordado floral"
+      onclick="addToCart('Vestido primavera con Bordado floral', 270,'estido primavera con Bordado floral')">
+        Agregar al carrito
+      </button>
+    </div>
+
+
+      <div class="producto-card" 
+      data-color="rojo" data-estacion="verano" data-ocasion="casual">
+      <img src="ropa2/0af893ac-75a5-4536-9a5b-aa5185d26450.jpg">
+      <h3>Blusa con bordado y mangas con olanes</h3>
+      <p class="precio">$260 MXN</p>
+      <p class="descripcion">Blusa blanca de estilo tradicional con bordado floral multicolor en el pecho. Cuenta con mangas cortas con olanes elegantes.</p>
+
+      <button class="btn"data-id="Blusa con bordado y mangas con olanes"
+       onclick="addToCart('Blusa con bordado y mangas con olanes', 260,'Blusa con bordado y mangas con olanes')">
+        Agregar al carrito
+      </button>
+    </div>
+
+      <div class="producto-card" 
+      data-color="rojo" data-estacion="verano" data-ocasion="casual">
+      <img src="ropa2/descarga (7).jpg">
+      <h3>Blusa Tradicional con rosales</h3>
+      <p class="precio">$290 MXN</p>
+      <p class="descripcion">Blusa blanca con cuello cuadrado contorneado por rosas bordadas.</p>
+
+      <button class="btn" data-id="Blusa Tradicional con rosales"
+      onclick="addToCart('Blusa Tradicional con rosales', 290,'Blusa Tradicional con rosales')">
+        Agregar al carrito
+      </button>
+    </div>
+
+
+      <div class="producto-card" 
+      data-color="rojo" data-estacion="verano" data-ocasion="casual">
+      <img src="Fotos de los productos/blusa5.jpg">
+      <h3>Blusa Amanecer Ancestral</h3>
+      <p class="precio">$450 MXN</p>
+      <p class="descripcion">Blusa clara con bordado central en tonos vivos que simbolizan el amanecer y la continuidad de las tradiciones.</p>
+
+      <button class="btn"data-id="Blusa Amanecer Ancestral"
+       onclick="addToCart('Blusa Amanecer Ancestral', 450,'Blusa Amanecer Ancestral')">
+        Agregar al carrito
+      </button>
+    </div>
+
+
+      <div class="producto-card" 
+      data-color="rojo" data-estacion="verano" data-ocasion="casual">
+      <img src="Fotos de los productos/cinta para cabello.jpg">
+      <h3>Colgantes Colores del Alma</h3>
+      <p class="precio">$90 MXN</p>
+      <p class="descripcion">Colgantes artesanales elaborados con hilos y borlas de colores vibrantes.</p>
+
+      <button class="btn" data-id="Colgantes Colores del Alma"
+      onclick="addToCart('Colgantes Colores del Alma', 90,'Colgantes Colores del Alma')">
+        Agregar al carrito
+      </button>
+    </div>
+
+
+      <div class="producto-card" 
+      data-color="rojo" data-estacion="verano" data-ocasion="casual">
+      <img src="Fotos de los productos/llaveros (3).jpg">
+      <h3>Llavero Espíritu del Mezcal</h3>
+      <p class="precio">$25 MXN</p>
+      <p class="descripcion">lavero artesanal con figura de botella, inspirado en la cultura festiva y tradicional de México.</p>
+
+      <button class="btn" data-id="Llavero Espíritu del Mezcal"
+      onclick="addToCart('Llavero Espíritu del Mezcal', 25,'Llavero Espíritu del Mezcal')">
+        Agregar al carrito
+      </button>
+    </div>
+
+
+
+      <div class="producto-card" 
+      data-color="rojo" data-estacion="verano" data-ocasion="casual">
+      <img src="Fotos de los productos/monedero (2).jpg">
+      <h3>Monedero Bordado Fiesta del Pueblo</h3>
+      <p class="precio">$90 MXN</p>
+      <p class="descripcion">Parche bordado a mano con chaquiras y motivos tradicionales que representan la vida comunitaria y las celebraciones populares.</p>
+
+      <button class="btn"data-id="Parche Bordado Fiesta del Pueblo"
+       onclick="addToCart('Parche Bordado Fiesta del Pueblo', 90,'Parche Bordado Fiesta del Pueblo')">
+        Agregar al carrito
+      </button>
+    </div>
+
+
+      <div class="producto-card" 
+      data-color="rojo" data-estacion="verano" data-ocasion="casual">
+      <img src="Fotos de los productos/pulsera de chaquira.jpg">
+      <h3>Pulceras Camino de Colores</h3>
+      <p class="precio">$25 MXN</p>
+      <p class="descripcion">Colección de collares artesanales elaborados con cuentas multicolores. Cada hilo simboliza los caminos que unen culturas y tradiciones.</p>
+
+      <button class="btn" data-id="Pulceras Camino de Colores"
+      onclick="addToCart('Pulceras Camino de Colores', 25,'Pulceras Camino de Colores')">
+        Agregar al carrito
+      </button>
+    </div>
+
+      <div class="producto-card" 
+      data-color="rojo" data-estacion="verano" data-ocasion="casual">
+      <img src="Fotos de los productos/camisa de hombre.jpg">
+      <h3>Camisa Tradicional Sendero Ancestral</h3>
+      <p class="precio">$250 MXN</p>
+      <p class="descripcion">Camisa artesanal en tono claro con detalles bordados en el frente y mangas. Inspirada en la vestimenta mixteca.</p>
+
+      <button class="btn"data-id="Camisa Tradicional Sendero Ancestral"
+       onclick="addToCart('Camisa Tradicional Sendero Ancestral', 250,'Camisa Tradicional Sendero Ancestral')">
+        Agregar al carrito
+      </button>
+    </div>
+
+
+      <div class="producto-card" 
+      data-color="rojo" data-estacion="verano" data-ocasion="casual">
+      <img src="Fotos de los productos/llaveros (4).jpg">
+      <h3>Llavero Raíces de Oaxaca</h3>
+      <p class="precio">$20 MXN</p>
+      <p class="descripcion">Llavero artesanal con textiles tradicionales y la palabra Oaxaca como símbolo de identidad y orgullo cultural.</p>
+
+      <button class="btn" data-id="Llavero Raíces de Oaxaca"
+      onclick="addToCart('Llavero Raíces de Oaxaca', 20,'Llavero Raíces de Oaxaca')">
+        Agregar al carrito
+      </button>
+    </div>
+
+
+      <div class="producto-card" 
+      data-color="rojo" data-estacion="verano" data-ocasion="casual">
+      <img src="Fotos de los productos/20260102_101539.jpg">
+      <h3> Bolsa Verde Monte Sagradol</h3>
+      <p class="precio">$75 MXN</p>
+      <p class="descripcion"> Bolsa tradicional tejida en telar en tono verde profundo, inspirada en la naturaleza y los montes sagrados.</p>
+
+      <button class="btn"data-id="Bolsa Verde Monte Sagrado"
+       onclick="addToCart('Bolsa Verde Monte Sagrado', 75,'Bolsa Verde Monte Sagrado')">
+        Agregar al carrito
+      </button>
+    </div>
+
+      <div class="producto-card" 
+      data-color="rojo" data-estacion="verano" data-ocasion="casual">
+      <img src="Fotos de los productos/bolsa.jpg">
+      <h3>Bolsa Fuego del Telar</h3>
+      <p class="precio">$150 MXN</p>
+      <p class="descripcion">Bolsa artesanal en tonos magenta con líneas tejidas a mano que reflejan la energía y el ritmo del telar tradicional.</p>
+
+      <button class="btn" data-id="Bolsa Fuego del Telar"
+      onclick="addToCart('Bolsa Fuego del Telar', 150,'Bolsa Fuego del Telar')">
+        Agregar al carrito
+      </button>
+    </div>
+    
+
+    <div class="producto-card" 
+      data-color="rojo" data-estacion="verano" data-ocasion="casual">
+      <img src="Fotos de los productos/blusa 4.jpg">
+      <h3>Blusa Jardín Nocturno</h3>
+      <p class="precio">$350 MXN</p>
+      <p class="descripcion">Blusa negra con bordado floral multicolor.</p>
+
+      <button class="btn" data-id="Blusa Jardín Nocturno"
+       onclick="addToCart('Blusa Jardín Nocturno', 350,'Blusa Jardín Nocturno')">
+        Agregar al carrito
+      </button>
+    </div>
+    <div class="producto-card" 
+      data-color="rojo" data-estacion="verano" data-ocasion="casual">
+      <img src="Fotos de los productos/blusa6.jpg">
+      <h3>Blusa Brisa del Algodón</h3>
+      <p class="precio">$450 MXN</p>
+      <p class="descripcion">Blusa blanca artesanal con delicados bordados florales en el pecho. Ligera, fresca y cómoda.</p>
+
+      <button class="btn" data-id="Blusa Brisa del Algodón"
+      onclick="addToCart('Blusa Brisa del Algodón', 450,'Blusa Brisa del Algodón')">
+        Agregar al carrito
+      </button>
+    </div>
+    <div class="producto-card" 
+      data-color="rojo" data-estacion="verano" data-ocasion="casual">
+      <img src="Fotos de los productos/llaveros (1).jpg">
+      <h3>Llavero Muñequitas del Corazón</h3>
+      <p class="precio">$70 MXN</p>
+      <p class="descripcion">Llavero artesanal con pequeñas muñequitas bordadas y borlas de colores vivos.</p>
+
+      <button class="btn" data-id="Llavero Muñequitas del Corazón"
+       onclick="addToCart('Llavero Muñequitas del Corazón', 70,'Llavero Muñequitas del Corazón')">
+        Agregar al carrito
+      </button>
+    </div>
+    <div class="producto-card" 
+      data-color="rojo" data-estacion="verano" data-ocasion="casual">
+      <img src="Fotos de los productos/llaveros (5).jpg">
+      <h3>Llavero Camino del Telar</h3>
+      <p class="precio">$50 MXN</p>
+      <p class="descripcion">Llavero artesanal elaborado con textil tradicional y detalles en cuero.</p>
+
+      <button class="btn" data-id="Llavero Camino del Telar"
+      onclick="addToCart('Llavero Camino del Telar', 50,'Llavero Camino del Telar')">
+        Agregar al carrito
+      </button>
+
+  </div>
+</section>
+<div id="modal-seleccion" class="modal-overlay" style="display:none; position:fixed; top:0; left:0; width:100%; height:100%; background:rgba(0,0,0,0.9); z-index:20000; justify-content:center; align-items:center; backdrop-filter: blur(8px);">
+  <div class="modal-content" style="background:#121212; padding:30px; border-radius:25px; width:340px; text-align:center; border: 2px solid #ffd700; animation: goldGlow 2s infinite alternate;">
+    
+    <img id="modal-img" src="" alt="Vista previa" style="width:180px; height:180px; object-fit:cover; border-radius:15px; margin-bottom:15px; border: 2px solid #ffd700; box-shadow: 0 0 15px #ffd700;">
+    
+    <h3 id="modal-titulo" style="margin-bottom:15px; color:#fff; text-shadow: 0 0 10px #ffd700; font-size: 1.4rem;">Producto</h3>
+    
+    <div style="margin-bottom:15px; text-align:left; color: white;">
+      <label style="font-weight:bold; font-size:14px; color: #ffd700;">Selecciona Talla:</label>
+      <select id="modal-talla" class="modal-input-oro">
+        <option value="CH">Exra Chica (XCH)</option>
+        <option value="CH">Chica (CH)</option>
+        <option value="M">Mediana (M)</option>
+        <option value="G">Grande (G)</option>
+        <option value="XG">Extra Grande (XG)</option>
+      </select>
+    </div>
+
+    <div style="margin-bottom:20px; text-align:left; color: white;">
+      <label style="font-weight:bold; font-size:14px; color: #ffd700;">Cantidad:</label>
+      <input type="number" id="modal-cantidad" value="1" min="1" class="modal-input-oro">
+    </div>
+
+    <div style="display:flex; gap:12px;">
+      <button onclick="cerrarModal()" class="btn-modal-oro">Cancelar</button>
+      <button id="btn-confirmar-modal" class="btn-modal-oro">Aceptar</button>
+    </div>
+  </div>
+</div>
+
+<footer class="pie-pagina">
+  <p>&copy; 2026 NiKuelitaNotal. No es una compra, es un legado artesanal.</p>
+</footer>
+<!-- SCRIPT -->
+<script>
+/* ====== CONFIGURACIÓN DE STOCK INICIAL ====== */
+// Asegúrate de que estos nombres sean EXACTAMENTE iguales a los data-id de tus botones HTML
+/* ====== CONFIGURACIÓN DE STOCK INICIAL ====== */
+const stockInicial = {
+    "Morral Noche de Telar": 3,
+    "Blusa Caminos del Viento": 2,
+    "Vestido primavera con Bordado floral": 4,
+    "Blusa con bordado y mangas con olanes": 2,
+    "Blusa Tradicional con rosales": 1,
+    "Blusa Amanecer Ancestral": 3,
+    "Colgantes Colores del Alma": 5,
+    "Llavero Espíritu del Mezcal": 10,
+    "Parche Bordado Fiesta del Pueblo": 3,
+    "Pulceras Camino de Colores": 10,
+    "Camisa Tradicional Sendero Ancestral": 10,
+    "Llavero Raíces de Oaxaca": 10,
+    "Bolsa Verde Monte Sagrado": 10,
+    "Bolsa Fuego del Telar": 10,
+    "Blusa Jardín Nocturno": 10,
+    "Blusa Brisa del Algodón": 10,
+    "Llavero Muñequitas del Corazón": 10,
+    "Llavero Camino del Telar": 10
+};
+
+/* ====== PERSISTENCIA DE DATOS ====== */
+let cart = JSON.parse(localStorage.getItem("cart")) || [];
+let inventarioActual = JSON.parse(localStorage.getItem("inventario_VERMAS")) || stockInicial;
+let productoPendiente = null; // Para guardar el producto mientras eliges talla
+
+function guardarEnStorage() {
+    localStorage.setItem("cart", JSON.stringify(cart));
+    localStorage.setItem("inventario_VERMAS", JSON.stringify(inventarioActual));
+}
+
+/* ====== FUNCIONES DEL MODAL ====== */
+function cerrarModal() {
+    document.getElementById("modal-seleccion").style.display = "none";
+    productoPendiente = null;
+}
+
+function addToCart(nombre, precio, id) {
+    // 1. Buscamos la imagen del producto dentro de su tarjeta
+    const botonPresionado = document.querySelector(`button[data-id="${id}"]`);
+    const card = botonPresionado.closest('.producto-card');
+    const imagenSrc = card.querySelector('img').src;
+
+    // 2. Guardamos los datos temporalmente
+    productoPendiente = { 
+        nombre: nombre, 
+        precio: precio, 
+        id: id, 
+        stockMax: inventarioActual[id] 
+    };
+
+    // 3. Llenamos el modal con la info del producto
+    document.getElementById("modal-titulo").textContent = nombre;
+    document.getElementById("modal-img").src = imagenSrc;
+    document.getElementById("modal-cantidad").value = 1;
+    document.getElementById("modal-cantidad").max = inventarioActual[id];
+
+    // 4. Mostramos el modal
+    document.getElementById("modal-seleccion").style.display = "flex";
+}
+
+function confirmarSeleccion() {
+    if (!productoPendiente) return;
+
+    const talla = document.getElementById("modal-talla").value;
+    const cantidad = parseInt(document.getElementById("modal-cantidad").value);
+
+    // Validar stock antes de agregar
+    if (cantidad > inventarioActual[productoPendiente.id] || cantidad <= 0) {
+        alert("Lo sentimos, no hay suficiente stock disponible.");
+        return;
+    }
+
+    // Descontar del inventario
+    inventarioActual[productoPendiente.id] -= cantidad;
+
+    // Agregar al carrito
+    cart.push({
+        nombre: `${productoPendiente.nombre} (Talla ${talla})`,
+        precioIndividual: productoPendiente.precio,
+        precioTotal: productoPendiente.precio * cantidad,
+        id: productoPendiente.id,
+        cantidad: cantidad,
+        talla: talla
+    });
+
+    guardarEnStorage();
+    showToast(`${cantidad}x ${productoPendiente.nombre} añadido`);
+    renderCart();
+    actualizarBotonesYStock();
+    cerrarModal();
+}
+
+/* ====== CARRITO ====== */
+function renderCart() {
+    const items = document.querySelector(".cart-items");
+    const totalEl = document.querySelector(".cart-total");
+    const countEl = document.getElementById("cart-count");
+
+    if(!items) return;
+
+    items.innerHTML = "";
+    let total = 0;
+
+    cart.forEach((item, index) => {
+        items.innerHTML += `
+            <div class="cart-item" style="display:flex; justify-content:space-between; align-items:center; margin-bottom:10px; border-bottom:1px solid #eee; padding-bottom:5px;">
+                <div style="text-align:left;">
+                    <div style="font-weight:bold; font-size:14px;">${item.nombre}</div>
+                    <small style="color:#777;">Cant: ${item.cantidad}</small>
+                </div>
+                <strong>$${item.precioTotal}</strong>
+                <button class="eliminar" onclick="removeItem(${index}, '${item.id}', ${item.cantidad})" style="background:none; border:none; color:red; cursor:pointer; font-size:16px;">✖</button>
+            </div>
+        `;
+        total += item.precioTotal;
+    });
+
+    totalEl.textContent = `Total: $${total} MXN`;
+    if(countEl) countEl.textContent = cart.length;
+}
+
+function removeItem(index, id, cantidad) {
+    if (inventarioActual[id] !== undefined) {
+        inventarioActual[id] += cantidad;
+    }
+    cart.splice(index, 1);
+    guardarEnStorage();
+    renderCart();
+    actualizarBotonesYStock();
+}
+
+/* ====== ACTUALIZAR INTERFAZ ====== */
+function actualizarBotonesYStock() {
+    document.querySelectorAll(".producto-card").forEach(card => {
+        const btn = card.querySelector("button[data-id]");
+        if(!btn) return;
+        
+        const id = btn.dataset.id;
+        const stock = inventarioActual[id] !== undefined ? inventarioActual[id] : 0;
+
+        let badge = card.querySelector(".stock-badge");
+        if (!badge) {
+            badge = document.createElement("div");
+            badge.className = "stock-badge";
+            badge.style.cssText = "position:absolute; top:10px; right:10px; background:#af19f5; color:white; padding:4px 10px; border-radius:15px; font-size:11px; font-weight:bold; z-index:5;";
+            card.style.position = "relative";
+            card.appendChild(badge);
+        }
+
+        if (stock > 0) {
+            card.style.filter = "none";
+            badge.textContent = `${stock} disponibles`;
+            badge.style.background = stock <= 2 ? "#ff4757" : "#af19f5";
+            btn.textContent = "Agregar al carrito";
+            btn.disabled = false;
+            btn.style.opacity = "1";
+        } else {
+            card.style.filter = "grayscale(1)";
+            badge.textContent = "Agotado";
+            badge.style.background = "#555";
+            btn.textContent = "No disponible";
+            btn.disabled = true;
+            btn.style.opacity = "0.5";
+        }
+    });
+}
+
+/* ====== NOTIFICACIONES ====== */
+function showToast(nombre) {
+    let container = document.getElementById('toast-container') || (function() {
+        let c = document.createElement('div'); c.id = 'toast-container';
+        c.style.cssText = "position:fixed; bottom:20px; right:20px; z-index:10000;";
+        document.body.appendChild(c); return c;
+    })();
+    const toast = document.createElement('div');
+    toast.style.cssText = "background:#333; color:white; padding:12px 20px; border-radius:8px; margin-top:10px; border-left:5px solid #af19f5; box-shadow: 0 4px 10px rgba(0,0,0,0.2);";
+    toast.innerHTML = `✨ <b>${nombre}</b>`;
+    container.appendChild(toast);
+    setTimeout(() => { toast.remove(); }, 2500);
+}
+
+function toggleCart() {
+    document.getElementById("cart-panel").classList.toggle("open");
+}
+
+/* ====== INICIO ====== */
+document.addEventListener("DOMContentLoaded", () => {
+    renderCart();
+    actualizarBotonesYStock();
+    // Asignar el evento al botón del modal una sola vez
+    document.getElementById("btn-confirmar-modal").onclick = confirmarSeleccion;
+});
+</script>
+
+</body>
+</html>

@@ -1,0 +1,13 @@
+node_modules/
+vendor/
+.env
+*.log
+*.zip
+*.rar
+*.sql
+*.tar
+*.gz
+xampp/
+cache/
+temp/
+
